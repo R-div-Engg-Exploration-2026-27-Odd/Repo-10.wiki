@@ -1,0 +1,1 @@
+<img width="1755" height="815" alt="team info exploration" src="https://github.com/user-attachments/assets/f3b57ef5-1960-4900-a825-6acc13fb1be6" />
