@@ -1,7 +1,9 @@
 1. 2D diagrams
+<img width="480" height="404" alt="image" src="https://github.com/user-attachments/assets/411e15fb-5fef-4be6-97ae-d0a8c6052832" />
 
+<img width="480" height="402" alt="image" src="https://github.com/user-attachments/assets/f2e200a1-c3ae-4b83-9b1f-fccdf5a756f9" />
 
-
+<img width="480" height="488" alt="image" src="https://github.com/user-attachments/assets/4a4d57ad-3f24-422b-9175-4f2d5b5b79b8" />
 
 
 
