@@ -8,6 +8,7 @@
 
 
 
+
 2. 3D parts
 <img width="399" height="391" alt="image" src="https://github.com/user-attachments/assets/feb3f9b5-1818-4099-ad23-3bc73c0d321f" />
 
@@ -47,14 +48,20 @@
 
 
 
+
+
 3. ASSEMBLY
 
 <img width="445" height="406" alt="image" src="https://github.com/user-attachments/assets/55c6a2b2-8888-4917-b03f-551a1473e926" />
 
 
+
+
 4. CIRCUIT DIAGRAM
 
 <img width="427" height="462" alt="image" src="https://github.com/user-attachments/assets/de590c5f-660e-41ee-bf07-fc16b321f0ab" />
+
+
 
 
 5. FLOW CHART
