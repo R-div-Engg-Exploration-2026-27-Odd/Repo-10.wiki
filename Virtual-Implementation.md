@@ -59,7 +59,8 @@
 
 4. CIRCUIT DIAGRAM
 
-<img width="427" height="462" alt="image" src="https://github.com/user-attachments/assets/de590c5f-660e-41ee-bf07-fc16b321f0ab" />
+<img width="446" height="390" alt="circuit last final" src="https://github.com/user-attachments/assets/2dae0dee-2877-4276-91dc-986b59aaa0bd" />
+
 
 
 
